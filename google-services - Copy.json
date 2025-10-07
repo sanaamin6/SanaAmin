@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "513428265090",
+    "firebase_url": "https://studenthub-e3e5a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "studenthub-e3e5a",
+    "storage_bucket": "studenthub-e3e5a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:513428265090:android:c688c4861a6488a87f3c9b",
+        "android_client_info": {
+          "package_name": "com.uni_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEMI7B2uxgeJKUVvvxDpWXbN1hrtsO0oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
